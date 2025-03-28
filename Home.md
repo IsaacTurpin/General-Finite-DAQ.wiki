@@ -5,7 +5,7 @@
 * Have the ability to save the data acquired to multiple different file types - txt, csv, tdms
 * Capability to read data from an existing file and display it on the graph
 * Feature the ability to copy data and graph image to clipboard
-* Include the option of basic data analysis - mean average of data, for example
+* Include the option of basic data analysis - for example, the mean average of the data
 * Be able to clear the data on the graph
 * Be able to reset the configuration settings of the analysis to default values
 * Full application polish - include tool tips, keyboard shortcuts, and unique run time menu
