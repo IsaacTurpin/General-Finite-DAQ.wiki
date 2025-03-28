@@ -6,10 +6,14 @@
 * Capability to read data from an existing file and display it on the graph
 * Feature the ability to copy data and graph image to clipboard
 * Include the option of basic data analysis - mean average of data, for example
+* Be able to clear the data on the graph
+* Be able to reset the configuration settings of the analysis to default values
 * Full application polish - include tool tips, keyboard shortcuts, and unique run time menu
+* Full application deployment - executable build and installer to install executable and dependencies to any machine
 
 # Design
 
 # Testing
 
 # Deployment
+This application will include a build exe file, as well as having an installer to install the build and dependencies to any machine.
