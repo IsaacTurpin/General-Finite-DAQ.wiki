@@ -1,4 +1,5 @@
 # Requirements
+* Developed in LabVIEW
 * Acquire finite data from a single channel
 * Display the acquired data on a graph
 * Feature the ability to configure the acquired data - options to set the sample rate and number of samples so user has control
@@ -12,6 +13,11 @@
 * Full application deployment - executable build and installer to install executable and dependencies to any machine
 
 # Design
+
+## Front Panel (User Interface)
+
+## Block Diagram (Code)
+
 
 # Testing
 
