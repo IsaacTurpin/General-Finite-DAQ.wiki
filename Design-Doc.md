@@ -46,18 +46,18 @@ The program will be made using an event driven structure combined with a state m
 To make the event based state machine I will need to use a case structure containing all the possible states, inside of a while loop. One of these cases will need to be a case made to wait for an event, this case will contain an event structure and select the next state to transition to accordingly. The flow of the program will result in this case always being returned to (unless application stopped), ready for the next event to occur.
 
 States and flow:
-* Initialise state - Initialises the starting data for the application - transitions to Update user interface state
-* Update user interface state - Updates the user interface - transitions to Wait for event state
-* Wait for event state - Waits for an event from the event structure then transitions to the relevant state
-* Configure data state - Handles the configuration of the acquisition - transitions to Wait for event state
-* Acquire data state - Handles the data acquisition - transitions to the Update user interface state
-* Reset Config data state - Transitions to the Initialise state
-* Clear data state - Clears the data on the graph - transitions to the Update user interface state
-* Analyse data state - Calculates the mean of the data - transitions to the Wait for Event state 
-* Save data file state - Saves data to a file - transitions to the Wait for event state
-* Open data file state - Opens a data file - transitions to Wait for event state
-* Error state - Displays an error message if an error occurs - transitions to Stop state
-* Stop state - Stops the application
+* **Initialise state** - Initialises the starting data for the application - transitions to **Update user interface state**
+* **Update user interface state** - Updates the user interface - transitions to **Wait for event state**
+*** Wait for event state** - Waits for an event from the event structure then transitions to _**the relevant state**_
+* **Configure data state** - Handles the configuration of the acquisition - transitions to **Wait for event state**
+* **Acquire data state** - Handles the data acquisition - transitions to the **Update user interface state**
+* **Reset Config data state** - Transitions to the **Initialise state**
+* **Clear data state** - Clears the data on the graph - transitions to the **Update user interface state**
+* **Analyse data state** - Calculates the mean of the data - transitions to the **Wait for Event state** 
+* **Save data file state** - Saves data to a file - transitions to the **Wait for event state**
+* **Open data file state** - Opens a data file - transitions to **Wait for event state**
+* **Error state** - Displays an error message if an error occurs - transitions to **Stop state**
+* **Stop state** - Stops the application
 
 
 # Testing
