@@ -59,6 +59,8 @@ States and flow:
 * **Error state** - Displays an error message if an error occurs - transitions to **Stop state**
 * **Stop state** - Stops the application
 
+To keep the code tidy, modular, and reusable, each state will call a separate VI to handle all functionality.
+
 
 # Testing
 Unit test - event driven state machine functionality. Test each button takes you to the correct case.
