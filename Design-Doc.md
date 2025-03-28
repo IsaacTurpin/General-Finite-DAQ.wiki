@@ -48,7 +48,7 @@ To make the event based state machine I will need to use a case structure contai
 States and flow:
 * **Initialise state** - Initialises the starting data for the application - transitions to **Update user interface state**
 * **Update user interface state** - Updates the user interface - transitions to **Wait for event state**
-*** Wait for event state** - Waits for an event from the event structure then transitions to _**the relevant state**_
+* ** Wait for event state** - Waits for an event from the event structure then transitions to _**the relevant state**_
 * **Configure data state** - Handles the configuration of the acquisition - transitions to **Wait for event state**
 * **Acquire data state** - Handles the data acquisition - transitions to the **Update user interface state**
 * **Reset Config data state** - Transitions to the **Initialise state**
