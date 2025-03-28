@@ -15,8 +15,30 @@
 # Design
 
 ## Front Panel (User Interface)
+The front panel should have a clear and visually consistent style and look with every component being an 'NXG style' component in LabVIEW. To keep consistent, all buttons should be the same size and be spaced as appropriate for the cleanest visual aesthetic. The front panel should be split into three sections, core controls, graph, and additional controls. 
+
+Core controls should be located on the left hand side as buttons:
+* Configure data button - 
+* Acquire data button - 
+* Save data to file button - accompanied by a select file type dropdown menu
+* Read data from file button -  
+* Analyse data button - 
+* Clear graph button - 
+* Reset configuration settings button - 
+
+The graph should be the most prominent feature, taking up the largest section of the front panel and being the focus of the users' attention. The graph should take up the middle and right side of the front panel, with a small gap between the leftmost point of the graph and the right most point of the buttons on the left side of the front panel. This should be a clear separation of ease of reading but not leave a large blank space.
+
+Underneath the graph should be the section containing the additional controls:
+* Copy graph image button
+* Copy graph data button
+* Actual sample rate indicator
+
+Run time menu and tool tips
+
 
 ## Block Diagram (Code)
+The program will be made using an event driven structure. 
+talk about VIs to be made etc.
 
 
 # Testing
