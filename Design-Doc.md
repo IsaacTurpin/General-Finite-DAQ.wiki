@@ -33,8 +33,12 @@ Underneath the graph should be the section containing the additional controls:
 * Copy graph data button
 * Actual sample rate indicator
 
-Run time menu and tool tips
+There should be a unique run time menu and tool tips as outlined in the requirements. The run time menu should include:
+* File option - opens dropdown where user can save and quit (separated by a delimiter so users don't accidently quit app)
+* Data option - opens dropdown menu for all data operations: configure data, acquire data, and analyse data
+* Settings option - opens dropdown where users can select to clear graph or reset configuration settings
 
+Every component on the front panel should also feature a tool tip so when the user hovers their mouse over a button they get a brief description of its functionality to ensure user clarity.
 
 ## Block Diagram (Code)
 The program will be made using an event driven structure. 
