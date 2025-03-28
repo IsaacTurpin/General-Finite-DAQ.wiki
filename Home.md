@@ -1,5 +1,5 @@
 # Requirements
-* Acquire finite data from multiple channels
+* Acquire finite data from a single channel
 * Display the acquired data on a graph
 * Feature the ability to configure the acquired data - options to set the sample rate and number of samples so user has control
 * Have the ability to save the data acquired to multiple different file types - txt, csv, tdms
