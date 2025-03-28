@@ -18,13 +18,13 @@
 The front panel should have a clear and visually consistent style and look with every component being an 'NXG style' component in LabVIEW. To keep consistent, all buttons should be the same size and be spaced as appropriate for the cleanest visual aesthetic. The front panel should be split into three sections, core controls, graph, and additional controls. 
 
 Core controls should be located on the left hand side as buttons:
-* Configure data button - 
-* Acquire data button - 
+* Configure data button - This should trigger a pop up box where users can select the channel(s) of data from the DAQ device, select the number of samples they want to collect, select their desired sample rate, select the minimum and maximum voltage values for their hardware. There should be buttons for them to 'ok' their changes or to cancel them. Having this in it's own pop up dialog box avoids clutter on the front panel. The dialog box will close once the user presses ok or cancel.
+* Acquire data button 
 * Save data to file button - accompanied by a select file type dropdown menu
-* Read data from file button -  
-* Analyse data button - 
-* Clear graph button - 
-* Reset configuration settings button - 
+* Read data from file button
+* Analyse data button 
+* Clear graph button
+* Reset configuration settings button
 
 The graph should be the most prominent feature, taking up the largest section of the front panel and being the focus of the users' attention. The graph should take up the middle and right side of the front panel, with a small gap between the leftmost point of the graph and the right most point of the buttons on the left side of the front panel. This should be a clear separation of ease of reading but not leave a large blank space.
 
