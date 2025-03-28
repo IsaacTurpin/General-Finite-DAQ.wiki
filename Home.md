@@ -16,4 +16,4 @@
 # Testing
 
 # Deployment
-This application will include a build exe file, as well as having an installer to install the build and dependencies to any machine.
+This application will include a build '.exe' file, as well as having an installer to install the build and dependencies to any machine.
