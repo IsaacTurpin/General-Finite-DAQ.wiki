@@ -69,6 +69,7 @@ To keep the code tidy, modular, and reusable, each state will call a separate VI
 * Unit test - Configuration Dialogue Box VI, verify Configuration Settings out are the expected values.
 * Unit test - Configuration File Path Constant VI, verify the file path is the expected value.
 * Unit test - Recovery File Constant VI, verify the file path is the expected value.
+* Unit test - Data File Directory Constant VI, verify the file path is the expected value.
 
 
 
