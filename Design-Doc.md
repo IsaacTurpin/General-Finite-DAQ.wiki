@@ -63,11 +63,11 @@ To keep the code tidy, modular, and reusable, each state will call a separate VI
 
 
 # Testing
-Unit test - Event driven state machine functionality, manual unit test. Test each button takes you to the correct case.
-Unit test - Acquire Data VI, verify sample rate output is within acceptable range.
-Unit test - Acquire Data VI, verify Data out array is the correct size.
-Unit test - Configuration Dialogue Box VI, verify Configuration Settings out are the expected values.
-Unit test - Configuration File Path Constant VI, verify the file path is the expected value.
+* Unit test - Event driven state machine functionality, manual unit test. Test each button takes you to the correct case.
+* Unit test - Acquire Data VI, verify sample rate output is within acceptable range.
+* Unit test - Acquire Data VI, verify Data out array is the correct size.
+* Unit test - Configuration Dialogue Box VI, verify Configuration Settings out are the expected values.
+* Unit test - Configuration File Path Constant VI, verify the file path is the expected value.
 
 
 
