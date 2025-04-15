@@ -70,8 +70,9 @@ To keep the code tidy, modular, and reusable, each state will call a separate VI
 * Unit test - Configuration File Path Constant VI, verify the file path is the expected value.
 * Unit test - Recovery File Constant VI, verify the file path is the expected value.
 * Unit test - Data File Directory Constant VI, verify the file path is the expected value.
-
-
+* Integration test - Test each SubVI as it is added within each case.
+* System test - Test the system as a whole and validate that the program works as expected.
+* User Acceptance test - Test the software to ensure the user requirements are all met.
 
 # Deployment
 This application will include a build '.exe' file, as well as having an installer to install the build and dependencies to any machine. 
